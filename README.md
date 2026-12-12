@@ -23,3 +23,5 @@ Slash: `/geo-do-jeito-certo`. Argumentos: `marca`, `prompts`, `medir`, `80-20`.
 4. Medir de novo na mesma coorte. SoV que cai porque o N subiu é diluição.
 
 Higiene de crawler (`llms.txt`, schema) fica na skill `seo-geo`. Volume de busca, na skill `keyword-planner`.
+
+Papers, logs e limites dos números: [`references/fontes.md`](references/fontes.md).

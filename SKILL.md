@@ -18,7 +18,7 @@ Método para a marca ser **citada e recomendada** quando alguém pergunta ao cha
 
 Técnico (llms.txt, schema, crawlers, bloco 134–167) = skill `seo-geo`: higiene, fazer, **não é a estratégia**. Volume de busca = skill `keyword-planner`: semente de dor, **não** o ranking GEO.
 
-SEO bem feito só segura GEO se ninguém no nicho estiver fazendo GEO. Duas máquinas: blog humano (SEO, não mexer se já ranqueia) + páginas de pergunta (dark no mesmo host **ou** subdomínio). Locale no produto (EN/FR no app) **não** é frente GEO.
+SEO bem feito só segura GEO se ninguém no nicho estiver fazendo GEO. Google AIO/AI Mode: Search Central ainda trata como SEO. ChatGPT/Claude/Perplexity: matriz prompt × motor. Duas máquinas: blog humano (SEO, não mexer se já ranqueia) + páginas de pergunta (dark no mesmo host **ou** subdomínio). Locale no produto (EN/FR no app) **não** é frente GEO.
 
 ## Errado
 
@@ -78,7 +78,7 @@ N=5 no próprio chat **não** é baseline. 80/20: ≥ **50** prompts; estratégi
 
 Site lido pelo robô + SoV baixo: **não** começa em `llms.txt`. Escreve a célula ausente.
 
-Balcão sempre: “como nos conheceu” com opções **embaralhadas** (ChatGPT/Claude/Gemini/Perplexity). UTM no chip (~10–25% clicam). GSC: busca da **marca**. Lead mais quente (conversão ~2×). Maioria zero-click. Prazo ~**60 dias**. B2B + ticket alto rende mais. GEO sem SEO também puxa lead.
+Balcão sempre: “como nos conheceu” com opções **embaralhadas** (ChatGPT/Claude/Gemini/Perplexity). UTM no chip (poucos clicam). GSC: busca da **marca**. Lead mais quente: taxa vs orgânico ~1,2–4,5× nos estudos; volume ChatGPT ~0,6% do orgânico Google — Google ainda leva a conversão absoluta. Maioria zero-click. Prazo operacional ~**60 dias** (não é paper). B2B + ticket alto rende mais. GEO sem SEO também puxa lead.
 
 80/20 sem agência: ~50 URLs pergunta+resposta+FAQ+comparativo. Se o site não diz, a IA não repete. Sem scrape: mede no balcão.
 
@@ -113,3 +113,18 @@ Pedir dashboard visibilidade/recomendação/SoV **por motor**, na **mesma coorte
 | “Site lido = GEO feito” | Crawl saudável + SoV baixo = retrieval; escreve a célula ausente |
 | “Comparativo nomeado é smear” | A vs B honesto contra quem a IA já nomeia **é** o prompt de compra |
 | “134–167 palavras é o método” | Citability (`seo-geo`); aqui a unidade é prompt |
+
+## Fontes
+
+Notas e limites: `references/fontes.md`. Números abaixo são recorte 12/12/2026.
+
+| Tese | Fonte |
+| --- | --- |
+| Stuffing não sobe; estatística/citação/quote até ~40% no texto gerado | Aggarwal et al., KDD 2024, [arXiv:2311.09735](https://arxiv.org/abs/2311.09735) (página já no top-5 Google) |
+| Tabela/lista/1-2-3: +17,3% citation rate | GEO-SFE, [arXiv:2603.29979](https://arxiv.org/abs/2603.29979) |
+| AIO/AI Mode ainda é SEO; Search ignora `llms.txt` | [Google Search Central](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) (02/12/2026) |
+| `llms.txt` não muda citação | [Ahrefs 137k](https://ahrefs.com/blog/llmstxt-study/) (97% zero request); [SE Ranking 300k](https://seranking.com/blog/llms-txt/) |
+| Menção ≠ citação; motor ≠ motor | [Semrush Ghost Citations](https://www.semrush.com/blog/the-ghost-citations-study/) |
+| Recuperado ≠ citado; rank de retrieval manda; H1=pergunta | [AirOps Fan-Out](https://www.airops.com/report/the-fan-out-effect-what-happens-between-a-query-and-a-citation) (UI ChatGPT) |
+| YouTube no AIO; Reddit caiu no ChatGPT | [AskWatch](https://askwatch.ai/research/studies/youtube-in-ai-search-2026-12); [Promptwatch](https://promptwatch.com/blog/chatgpt-stop-citing-reddit) |
+| Conversão: taxa sobe, volume pequeno | [Haynes / SEL](https://searchengineland.com/chatgpt-sends-less-than-googles-traffic-497705) (0,62% volume; ~4,5× taxa nos 55 sites) |
